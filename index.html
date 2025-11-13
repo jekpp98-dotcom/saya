@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldan Husaeni | Portfolio Modern</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">AldanUsaeni.dev</div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero section observed">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Aldan Usaeni</h1>
+                <h2>Mahasiswa Universitas Komputama</h2>
+                <p>
+                    Menjadi bagian dari perubahan digital masa depan.<br/>
+                    Siap berkolaborasi dan berkembang bersama Anda.
+                </p>
+                <div>
+                    <a href="#portfolio" class="btn primary-btn">Lihat Karya</a>
+                    <a href="#contact" class="btn secondary-btn">Hubungi Saya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section observed">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2>Tentang Saya</h2>
+                <p>
+                    Saya Aldan Usaeni, mahasiswa Universitas Komputama yang memiliki minat besar di dunia pengembangan web dan teknologi informasi. Berorientasi pada pembelajaran aktif, inovatif, dan siap beradaptasi dengan tantangan baru.
+                </p>
+                <ul>
+                    <li><strong>Keahlian:</strong> HTML, CSS, JavaScript, React, UI/UX Dasar</li>
+                    <li><strong>Pendidikan:</strong> S1 Teknik Informatika, Universitas Komputama</li>
+                    <li><strong>Minat:</strong> Frontend Development, UI/UX, dan Kolaborasi Teknologi</li>
+                </ul>
+            </div>
+            <div class="about-img">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Foto Profil Aldan" />
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section observed">
+        <div class="container">
+            <h2>Portofolio Pilihan</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <h3>Landing Page Kampus</h3>
+                    <p>HTML, CSS, JS — Landing page informatif untuk calon mahasiswa baru Komputama.</p>
+                </div>
+                <div class="portfolio-card">
+                    <h3>Website UKM IT</h3>
+                    <p>React — Website profil & agenda Unit Kegiatan Mahasiswa berbasis komunitas teknologi.</p>
+                </div>
+                <div class="portfolio-card">
+                    <h3>Aplikasi To-Do Sederhana</h3>
+                    <p>JavaScript — Aplikasi pencatatan tugas harian dengan tampilan modern dan mudah digunakan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section observed">
+        <div class="container contact-flex">
+            <div class="contact-info">
+                <h2>Kontak Saya</h2>
+                <p>Tertarik diskusi, kolaborasi, atau ada pertanyaan? Silakan isi form berikut!</p>
+            </div>
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Nama Anda" required>
+                <input type="email" id="email" placeholder="Email Anda" required>
+                <textarea id="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                <button type="submit" class="btn primary-btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            &copy; 2025 Aldan Usaeni — Mahasiswa Universitas Komputama
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
